@@ -32,9 +32,11 @@ A handover-redirect rogue eNodeB built on OpenAirInterface, staged against a leg
 
 ### Stack
 
-`Python` · `C / C++` · `GNU Radio` · `Embedded Linux` · `SoapySDR`
-`srsRAN` · `OpenAirInterface` · `Open5GS` · `Osmocom` · `Wireshark` · `TEMS`
-Protocols: `5G NR` · `LTE` · `WCDMA/UMTS` · `GSM` · `NAS` · `RRC` · `ASN.1 (UPER)`
+**Languages** — `Python` `C / C++`
+
+**Radio & Tooling** — `GNU Radio` `Embedded Linux` `SoapySDR` `srsRAN` `OpenAirInterface` `Open5GS` `Osmocom` `Wireshark` `TEMS`
+
+**Protocols** — `5G NR` `LTE` `WCDMA/UMTS` `GSM` `NAS` `RRC` `ASN.1 (UPER)`
 
 ---
 
