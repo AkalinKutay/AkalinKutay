@@ -1,56 +1,41 @@
-<h1 align="center">KUTAY FURKAN AKALIN</h1>
-<p align="center"><b>RF · ELECTRONIC WARFARE · SIGNAL INTELLIGENCE</b></p>
-<p align="center"><i>If it transmits, it can be found. If it's encoded, it can be broken down.</i></p>
+# Kutay Furkan Akalın
 
-```
-> spectrum: 700 MHz — 6 GHz
-> targets:  2G · 3G · 4G · 5G NR
-> mode:     passive decode // controlled attack // detection
-> status:   listening.
-```
+**Radio Frequency & Electronic Warfare Engineer** — Signal Intelligence, SDR, cellular protocol analysis.
+
+I work on the lower and legacy layers of the cellular stack — the ones with little or no open-source coverage. Passive receiver chains from raw IQ to decoded signaling, rogue-infrastructure detection, and controlled attack environments for defensive research. Currently in the defense industry: RF/EW, SIGINT, and tactical communications across the 700 MHz – 6 GHz range.
+
+The work here is the independent side of that: taking 2G, 3G, and 4G radio protocols apart down to the bit.
 
 ---
 
-I turn raw IQ into decoded signaling. I build the parts of the cellular stack that open-source leaves blank — the silent, the legacy, the overlooked. By day: RF/EW and SIGINT for the defense industry. Off the clock: I take radio protocols apart down to the bit.
+### Focus
 
-No hardware hides. No broadcast stays private.
-
----
-
-### ▚ CAPABILITIES
-
-- **Decode what others can't** — full receiver chains from PHY to L3: cell search, channel coding, ASN.1. Down to the raw bits.
-- **Hunt rogue infrastructure** — IMSI-catcher and rogue-BTS analysis, anomaly detection, RF fingerprinting.
-- **Own the spectrum** — SDR integration across USRP, LimeSDR, HackRF, RTL-SDR. Direction finding, spectrum monitoring, GNSS denial.
-- **Ship it hardened** — embedded Linux, 24/7 unattended field operation, 48 systems delivered across land and air.
+- Passive cellular decoding — PHY to L3: cell search, channel coding, ASN.1 (UPER)
+- SDR signal processing — USRP, LimeSDR, HackRF, RTL-SDR via GNU Radio / SoapySDR
+- Rogue base station and IMSI-catcher analysis and detection
+- Direction finding, spectrum monitoring, GNSS denial
 
 ---
 
-### ▚ ARSENAL
+### Projects
 
-**[wcdma-decoder](https://github.com/AkalinKutay/wcdma-decoder)** — `Python` · **3G**
-A complete passive WCDMA receiver. Raw IQ in, decoded RRC system information out. P-SCH/S-SCH cell search, CPICH channel estimation, vectorized R=1/2 K=9 Viterbi, ASN.1 UPER parsing (MIB, SIB3/5/11/11bis/19) per 3GPP TS 25.331. **The WCDMA piece srsRAN and Osmocom never built.**
+**[wcdma-decoder](https://github.com/AkalinKutay/wcdma-decoder)** · `Python` · 3G
+A complete passive WCDMA receiver: raw IQ to decoded RRC system information. P-SCH/S-SCH cell search, CPICH channel estimation, a vectorized R=1/2 K=9 Viterbi decoder, and ASN.1 UPER parsing of MIB and SIB3/5/11/11bis/19 per 3GPP TS 25.331. The WCDMA broadcast layer is absent from srsRAN and Osmocom; this fills it. Validated on a live Band 1 network across five active UARFCNs.
 
-**[gsm-neighbor-scanner](https://github.com/AkalinKutay/gsm-neighbor-scanner)** — `Python` · **2G**
-Tunes any GSM BCCH, decodes System Information, maps the entire neighbor-cell topology to CSV/JSON/PCAP. Dynamic early-termination drops scan time from 25s to **3–4s**.
+**[gsm-neighbor-scanner](https://github.com/AkalinKutay/gsm-neighbor-scanner)** · `Python` · 2G
+Decodes GSM System Information from any BCCH, resolves neighbor-cell allocations, and maps network topology to CSV, JSON, and PCAP. Dynamic early-termination reduces scan time from roughly 25 seconds to 3–4.
 
-**[lte-hold-uplink](https://github.com/AkalinKutay/lte-hold-uplink)** — `C` · **4G**
-A handover-redirect rogue eNodeB on OpenAirInterface. Pulls the UE onto attacker-controlled airspace — built as a reference attack environment for the detectors that hunt it.
-
-> **2G → 3G → 4G.** Passive intelligence, end to end. Plus the attacks — so I can build what stops them.
+**[lte-hold-uplink](https://github.com/AkalinKutay/lte-hold-uplink)** · `C` · 4G
+A handover-redirect rogue eNodeB built on OpenAirInterface, staged against a legitimate cell and EPC core. Built as a reference attack environment for the detection systems designed to catch it.
 
 ---
 
-### ▚ STACK
+### Stack
 
 `Python` · `C / C++` · `GNU Radio` · `Embedded Linux` · `SoapySDR`
-`USRP B/N/X` · `LimeSDR` · `HackRF` · `RTL-SDR`
 `srsRAN` · `OpenAirInterface` · `Open5GS` · `Osmocom` · `Wireshark` · `TEMS`
-**Protocols:** 5G NR · LTE · WCDMA/UMTS · GSM · NAS · RRC · ASN.1 (UPER)
+Protocols: `5G NR` · `LTE` · `WCDMA/UMTS` · `GSM` · `NAS` · `RRC` · `ASN.1 (UPER)`
 
 ---
 
-<p align="center">
-📍 Ankara, Turkey &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/akalinkutay/">LinkedIn</a> &nbsp;·&nbsp; akalinkutay@gmail.com
-</p>
-<p align="center"><i>The spectrum talks. I listen.</i></p>
+Ankara, Turkey · [LinkedIn](https://www.linkedin.com/in/akalinkutay/) · akalinkutay@gmail.com
